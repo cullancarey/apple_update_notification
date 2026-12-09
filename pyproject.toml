@@ -5,13 +5,13 @@ description = "AWS Lambda app that tracks Apple OS releases and posts updates"
 requires-python = ">=3.13"
 dependencies = [
   "beautifulsoup4==4.15.0",
-  "soupsieve==2.10",
+  "soupsieve==4.1.4",
   "urllib3==2.8.0",
 ]
 
 [dependency-groups]
 dev = [
   "bandit==1.9.4",
-  "boto3==1.43.103",
+  "boto3==1.43.114",
   "pytest==9.1.1",
 ]
