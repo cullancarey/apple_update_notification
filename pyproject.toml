@@ -12,6 +12,6 @@ dependencies = [
 [dependency-groups]
 dev = [
   "bandit==1.9.4",
-  "boto3==1.43.114",
+  "boto3==1.44.23",
   "pytest==9.1.1",
 ]
