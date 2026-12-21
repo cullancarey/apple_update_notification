@@ -6,7 +6,7 @@ requires-python = ">=3.13"
 dependencies = [
   "beautifulsoup4==4.15.0",
   "soupsieve==4.1.4",
-  "urllib3==2.8.0",
+  "urllib3==2.8.1",
 ]
 
 [dependency-groups]
